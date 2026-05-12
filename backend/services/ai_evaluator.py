@@ -39,10 +39,9 @@ Final Recommendation:
         result_text = response.text
 
         match = re.search(
-            r'(\d{{1,3}})',
+            r'(\d{1,3})',
             result_text
-        )
-
+       )
         match_score = (
             int(match.group(1))
             if match else 0
