@@ -6,9 +6,9 @@ import os
 from routes.screening import router as screening_router
 
 load_dotenv()
-
-GOOGLE_API_KEY = os.getenv("AIzaSyCMW7UpOK3WKTUQIMtkMOX9ro9SRq7m9UQ")
-
+genai.configure(
+    api_key=os.getenv("GEMINI_API_KEY")
+)
 genai.configure(api_key=GOOGLE_API_KEY)
 
 app = FastAPI()
