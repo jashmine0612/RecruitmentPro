@@ -103,7 +103,7 @@ if st.button("🚀 Screen Candidates"):
 
         # API CALL
         response = requests.post(
-            "http://127.0.0.1:8000/screen_candidates",
+            "https://recruitmentpro.onrender.com/screen_candidates",
             files=files,
             data=data
         )
